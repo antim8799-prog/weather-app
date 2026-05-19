@@ -1,0 +1,123 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #c1e0e4b7, #04597508);
+    padding: 20px;
+}
+
+/* Main Weather Card */
+body>div:last-child {
+    width: 100%;
+    max-width: 400px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+
+    border-radius: 20px;
+    padding: 30px 20px;
+
+    text-align: center;
+
+    color: white;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Search Section */
+body>div:first-child {
+    position: absolute;
+    top: 30px;
+
+    width: 90%;
+    max-width: 400px;
+
+    display: flex;
+    gap: 10px;
+}
+
+/* Input */
+#city-input {
+    flex: 1;
+    padding: 14px 16px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+}
+
+/* Button */
+#search-button {
+    padding: 14px 18px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #ffffff;
+    color: #0083b0;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#search-button:hover {
+    background: #dff6ff;
+    transform: scale(1.05);
+}
+
+/* Weather Info */
+#city-name {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+#city-time {
+    font-size: 16px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+#city-temp {
+    font-size: 60px;
+    font-weight: bold;
+}
+
+/* Mobile Responsive */
+@media (max-width: 500px) {
+
+    #city-name {
+        font-size: 24px;
+    }
+
+    #city-temp {
+        font-size: 48px;
+    }
+
+    #search-button {
+        padding: 12px 14px;
+    }
+
+    #city-input {
+        padding: 12px;
+    }
+}
